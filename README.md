@@ -22,6 +22,12 @@ Cycle through the included wallpapers with:
 omarchy theme bg next
 ```
 
+## Portrait monitors
+
+Each painting has a matching vertical PNG in `portraits/`. On mixed-orientation
+desktops, the optional Omarchy background plugin selects the matching edition
+for each display. [Per-monitor setup](https://github.com/cai0baa/omarchy-cobalt-current-theme/tree/main/extras/portrait-background).
+
 ## Palette
 
 | Property | Value |
@@ -40,7 +46,7 @@ for accents against the theme background.
 ## Included
 
 - `colors.toml`, used by Omarchy to generate application-specific themes
-- 3 original impasto wallpapers, with `00-anchor.png` as the default
+- 3 impasto paintings, each with a 3840 × 2160 landscape and a 2160 × 3840 portrait edition. The default is `backgrounds/00-anchor.png`
 - `icons.theme`
 - `neovim.lua` with Aether-powered Neovim integration
 
@@ -64,13 +70,14 @@ Tested with Omarchy 3.8.4.
 
 The wallpaper artwork was generated for Caio Gastal Peter with OpenAI
 gpt-image 2.0, then curated and packaged as part of **The Impasto Collection**.
-The original background files retain their embedded C2PA provenance metadata.
+The 4K editions use super-resolution. Each file in `backgrounds/` has a matching
+vertical edition of the same name in `portraits/` for portrait displays.
 See [WALLPAPERS.md](WALLPAPERS.md) for attribution and reuse terms.
 
 ## Licenses
 
 - Configuration, source, and documentation: [MIT](LICENSE)
-- `backgrounds/*.png` and `preview.png`:
+- `backgrounds/*.png`, `portraits/*.png` and `preview.png`:
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), with the full
   [license text](LICENSE-ASSETS) and attribution details in
   [WALLPAPERS.md](WALLPAPERS.md)

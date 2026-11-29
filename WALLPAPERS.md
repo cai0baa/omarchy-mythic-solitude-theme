@@ -2,7 +2,7 @@
 
 ## Scope
 
-This file applies to every image in `backgrounds/` and to `preview.png`.
+This file applies to every image in `backgrounds/` and `portraits/`, and to `preview.png`.
 Those files are licensed separately from the theme configuration.
 
 ## Creator and provenance
@@ -13,18 +13,23 @@ Those files are licensed separately from the theme configuration.
 - Theme: **Mythic Solitude**
 
 The artwork was generated for the creator's OpenAI account without unlicensed
-third-party image inputs. The original files in `backgrounds/` retain their
-embedded C2PA Content Credentials. `preview.png` is a desktop screenshot made
+third-party image inputs. These 4K exports are derivatives. The original PNGs with their
+embedded C2PA Content Credentials remain available in the
+[original collection revision](https://github.com/cai0baa/omarchy-mythic-solitude-theme/tree/06471eb3abc6f41a6de955f08dcda58e1ba651d1/backgrounds). `preview.png` is a desktop screenshot made
 from the corresponding anchor wallpaper and theme.
+
+The landscape files use Upscayl Lite 4× super-resolution and a 16:9 crop. Portrait
+files use either an individually framed crop or an OpenAI ImageGen portrait
+adaptation, followed by super-resolution. Each pair shares its filename.
 
 ## Asset manifest
 
-| Distributed file | Collection asset |
-| --- | --- |
-| `backgrounds/00-anchor.png` | Impasto asset 11 |
-| `backgrounds/01-secondary.png` | Impasto asset 21 |
-| `backgrounds/02-secondary.png` | Impasto asset 24 |
-| `preview.png` | Desktop preview of Mythic Solitude |
+| Landscape file | Portrait file | Collection asset | Portrait treatment |
+| --- | --- | --- | --- |
+| `backgrounds/00-anchor.png` | `portraits/00-anchor.png` | Impasto asset 11 | Cropped from original |
+| `backgrounds/01-secondary.png` | `portraits/01-secondary.png` | Impasto asset 21 | Cropped from original |
+| `backgrounds/02-secondary.png` | `portraits/02-secondary.png` | Impasto asset 24 | Cropped from original |
+| `preview.png` | — | Desktop preview of Mythic Solitude | Desktop screenshot |
 
 ## License
 
